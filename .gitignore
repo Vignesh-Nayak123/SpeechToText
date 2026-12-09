@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / Vite
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local data, logs, secrets
+*.db
+*.log
+.env
+.env.local
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+*.mark
